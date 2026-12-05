@@ -1,0 +1,25 @@
+Start
+    Declarations
+        num SENTINEL_VALUE = 0
+        string POSITIVE_MSG = "That's a postive number."
+        string NEGATIVE_MSG = "That's a negative number."
+        num userNumber
+    getNumber()
+    while userNumber <> SENTINEL_VALUE
+        evaluateNumber()
+        getNumber()
+    endwhile
+Stop
+
+getNumber()
+    output "Enter a number (enter 0 to exit): "
+    input userNumber
+return
+
+evaluateNumber()
+    if userNumber > SENTINEL_VALUE then
+        output POSITIVE_MSG
+    else
+        output NEGATIVE_MSG
+    endif
+return
