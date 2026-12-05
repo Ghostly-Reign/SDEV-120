@@ -1,0 +1,29 @@
+Start
+    Declarations
+        string YES_ANSWER = "yes"
+        string GREETING_WORD = "Hello"
+        num START_COUNT = 0
+        num STEP_VALUE = 1
+        string playResponse
+        num repeatCount
+        num count
+    askToPlay()
+    if playResponse = YES_ANSWER then
+        playHelloGame()
+    endif
+Stop
+
+askToPlay()
+    output "Would you like to play a 'Hello' game? (yes/no): "
+    input playResponse
+return
+
+playHelloGame()
+    output "How many times would you like 'Hello' to be printed? "
+    input repeatCount
+    count = START_COUNT
+    while count < repeatCount
+        output GREETING_WORD
+        count = count + STEP_VALUE
+    endwhile
+return
